@@ -11,14 +11,6 @@
     {
       "path": "/api/cron/weekly-milestone",
       "schedule": "0 1 * * 1"
-    },
-    {
-      "path": "/api/cron/threads-post",
-      "schedule": "0 4 * * *"
-    },
-    {
-      "path": "/api/cron/threads-post",
-      "schedule": "0 13 * * *"
     }
   ]
 }
